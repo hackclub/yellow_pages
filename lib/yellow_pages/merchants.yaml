@@ -9664,6 +9664,9 @@
     - "3YXWHEPQAPOBP41"
   name: "PiShop.ca"
 - network_ids:
+    - "395709168475"
+  name: "Plaid"
+- network_ids:
     - "479338001247848"
   name: "Pop Mart"
 - network_ids:
