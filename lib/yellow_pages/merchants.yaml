@@ -9824,6 +9824,9 @@
     - "000086905330015"
   name: "WestJet"
 - network_ids:
+    - "ES15KIMEBINUOCD"
+  name: "Windscribe"
+- network_ids:
     - "C2RDLWPJS05JQ0H"
   name: "Windsurf"
 - network_ids:
